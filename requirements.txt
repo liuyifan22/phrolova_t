@@ -1,0 +1,14 @@
+# Inference (python -m phrolova_t). These pins reproduce the released results; on TinyHanzi Dino Park 6 px a fresh
+# environment with them reads 445 of 454 lines identically to the paper's run (Chinese AR 61.30 vs 61.25; the rest is
+# bf16 batch-composition noise). Other OpenCV builds change sub-pixel resampling slightly (9% of final readings
+# change on that set, at the same accuracy).
+torch==2.11.0
+transformers==5.14.1          # the cached LPD decoder uses the hybrid Qwen3.5 layers of transformers 5.x;
+                              # with another LM or version, run with --reference-decoder
+numpy==2.2.6
+opencv-python-headless==5.0.0.93
+safetensors
+# Training and data construction (training/, data/)
+scikit-learn
+Pillow
+scipy

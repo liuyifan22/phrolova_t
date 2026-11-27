@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phrolova-t"
+version = "1.0.0"
+description = "Phrolova-t: reading 5-7 px Chinese text as closed-set decoding with two layers of context"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch>=2.4",
+    "numpy>=1.26",
+    "opencv-python>=4.8",
+    "transformers>=5.0",
+    "safetensors",
+]
+
+[project.optional-dependencies]
+train = ["scikit-learn", "Pillow", "scipy"]
+data = ["Pillow", "scipy", "requests", "lmdb", "pyarrow"]
+
+[project.scripts]
+phrolova-t = "phrolova_t.__main__:main"
+
+[tool.setuptools]
+packages = ["phrolova_t"]
+
+[tool.setuptools.package-data]
+phrolova_t = ["resources/*.json"]
