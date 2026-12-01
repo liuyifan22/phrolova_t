@@ -114,14 +114,19 @@ data/            synthetic text, H2L, TinyHanzi construction and scoring, establ
 ## Citation
 
 ```bibtex
-@inproceedings{phrolovat,
-  title     = {6px Is Worth a Chinese Character: Context Learning for Visually Ambiguous Symbolic Systems},
-  author    = {TBD},
-  booktitle = {TBD},
-  year      = {TBD}
+@misc{liu20266pxworthchinesecharacter,
+      title={6px Is Worth a Chinese Character: Context Learning for Visually Ambiguous Symbolic Systems}, 
+      author={Yifan Liu},
+      year={2026},
+      eprint={2611.38978},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.38978}, 
 }
 ```
 
 ## License
 
-TBD.
+Copyright © 2026 Yifan Liu.
+
+This work is licensed under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
